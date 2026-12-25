@@ -1,16 +1,9 @@
 
-<h1 align="center">Hi, I'm Saniya Sayyad</h1>
-<h3 align="center">Data Analyst | Business Analyst | AI-Driven Analytics</h3>
+# 👋 Hi, I'm Saniya Sayyad
 
-<p align="center">
-  Turning business data into actionable insights, with an interest in applying AI to make analytics smarter and more efficient.
-</p>
+### Data Analyst | Business Analyst | AI-Driven Analytics
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/saniyasayyad45/">LinkedIn</a> ·
-  <a href="https://www.instagram.com/lifeof_saniyaaa/">Instagram</a> ·
-  <a href="mailto:saniyasayyad45@gmail.com">Email</a>
-</p>
+Turning business data into actionable insights, with an interest in applying AI to make analytics smarter and more efficient.
 
 ---
 
@@ -65,7 +58,8 @@ MIT World Peace University, Pune
 
 I'm open to connecting with recruiters, hiring teams and professionals working across data, business analytics and applied AI.
 
-- **Email:** saniyasayyad45@gmail.com
-- **LinkedIn:** Saniya Sayyad
-- **Instagram:** @lifeof_saniyaaa
-- **GitHub:** @saniyasayyad45
+- **Email:** [saniyasayyad45@gmail.com](mailto:saniyasayyad45@gmail.com)
+- **LinkedIn:** [Saniya Sayyad](https://www.linkedin.com/in/saniyasayyad45/)
+- **Instagram:** [@lifeof_saniyaaa](https://www.instagram.com/lifeof_saniyaaa/)
+- **GitHub:** [@saniyasayyad45](https://github.com/saniyasayyad45)
+

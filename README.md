@@ -9,10 +9,8 @@ Turning business data into actionable insights, with an interest in applying AI 
 
 ## About Me
 
-I'm an Electronics and Communication Engineering graduate from **MIT World Peace University, Pune**, with full-time experience in **GTM strategy and business analytics**, along with prior experience in data science.
-
-My experience includes analysing CRM and business data, evaluating sales funnel performance, tracking KPIs, and developing reports that support business decisions. I work across the intersection of **data, business and technology**—and I'm particularly interested in how AI can improve analytical workflows, uncover insights and support better decision-making.
-
+I'm a **Data & Business Analytics Professional** with full-time experience in **GTM strategy, business analytics and data-driven decision-making**, complemented by a background in data science.
+My experience includes analysing CRM and business data, evaluating sales funnel performance, tracking KPIs, and developing dashboards and reports to support business decisions. I work at the intersection of **data, business and technology**, with a growing focus on leveraging AI to improve analytical workflows and generate actionable insights.
 I'm currently exploring full-time opportunities in **Data Analytics, Business Analytics and Business Analysis**, including roles where I can contribute to AI-enabled analytical solutions.
 
 ## Current Focus
